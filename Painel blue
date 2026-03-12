@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Blue Panel</title>
+
+<style>
+
+body{
+background:linear-gradient(180deg,#020a30,#000814);
+font-family:Arial;
+color:white;
+text-align:center;
+margin-top:60px;
+}
+
+h1{
+color:#00c3ff;
+text-shadow:0 0 10px #00c3ff;
+}
+
+.panel{
+background:#0c1233;
+width:260px;
+margin:auto;
+padding:20px;
+border-radius:15px;
+box-shadow:0 0 20px #00aaff55;
+}
+
+button{
+width:200px;
+padding:12px;
+margin:10px;
+border:none;
+border-radius:10px;
+background:#00aaff;
+color:white;
+font-size:16px;
+transition:0.3s;
+}
+
+button:hover{
+background:#0088cc;
+transform:scale(1.05);
+}
+
+</style>
+</head>
+
+<body>
+
+<h1>BLUE PANEL</h1>
+
+<div class="panel">
+
+<button onclick="ativar('Aimbot')">Aimbot</button>
+<button onclick="ativar('ESP')">ESP</button>
